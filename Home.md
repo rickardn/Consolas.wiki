@@ -2,7 +2,7 @@
 
 ##Features
 
-* Using conventions to match argument classes to commands classes
+* Using conventions to match argument classes to command classes
 
 * Template Engines
     * Mustache
