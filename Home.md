@@ -9,7 +9,7 @@
     * Razor as optional plugin
 
 * Dependency injection
-* Ignore case ex. `grep --version` vs `grep --Version`
+* Ignore case eg. `grep --version` vs `grep --Version`
 
 * Boolean options of the form: `-flag`, `--flag`, and `/flag`. 
 * Boolean parameters can have a `+` or `-` appended to explicitly enable or disable the flag (in the same fashion as `mcs -debug+`).
