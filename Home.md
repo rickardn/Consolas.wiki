@@ -5,7 +5,7 @@
 * Using conventions to match argument classes to command classes
 
 * Template Engines
-    * Mustache
+    * [[Mustache]]
     * Razor as optional plugin
 
 * Dependency injection
