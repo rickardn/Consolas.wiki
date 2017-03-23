@@ -1,6 +1,6 @@
-#Welcome to the Consolas wiki!
+# Welcome to the Consolas wiki!
 
-##Features
+## Features
 
 * Using conventions to match argument classes to command classes
 
